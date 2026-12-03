@@ -21,8 +21,8 @@ importers:
         specifier: 1.8.0
         version: 1.8.0(zod@4.6.7)
       '@tanstack/ai-client':
-        specifier: 1.2.1
-        version: 1.2.1(zod@4.6.7)
+        specifier: 1.4.0
+        version: 1.4.0(zod@4.6.7)
       '@tanstack/ai-react':
         specifier: 1.1.1
         version: 1.1.1(@tanstack/ai@1.8.0(zod@4.6.7))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
@@ -59,6 +59,9 @@ packages:
   '@cfworker/json-schema@4.1.6':
     resolution: {integrity: sha512-YzVGTHXf4bzlyAL5KAvHYCdNbbt6zM5cYkAgxqxQPDQM6aZ4ShIIN5yJ+6q7YeonnevxT8k/LmD2tJi/jOiKkg==}
 
+  '@cfworker/json-schema@4.1.7':
+    resolution: {integrity: sha512-X/SpuO5UlfOsqkKSBKSlBUjp7oO22MspkhhqeaoU8aKOF6m8SR5Lue0kX/jujURN4xEvHa0ntWA2V3/DmXqN6w==}
+
   '@json-render/core@0.23.2':
     resolution: {integrity: sha512-2BRXjS2uWLLmlPnlw9kvtCYJFSmnYqBhUyqf6dx7MheKhedGoz80rf4s0XTdGDVue2MLwnFqpcamcEnHi1HLeQ==}
     peerDependencies:
@@ -72,11 +75,14 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@tanstack/ai-client@1.2.1':
-    resolution: {integrity: sha512-m6EjS6pRdbOxMrIIgWm6QtOfCGBbAh2QnV7PJ6b64xfeq908bTYk5U2dJKQboFN2PuAIHFa02Udbvu6nU5tp8g==}
+  '@tanstack/ai-client@1.4.0':
+    resolution: {integrity: sha512-crtxLXpUEUu3NwY60UzPY+Voc7uONxdDb/ZBYKFYv48xTvhwpblgjBPBcVttFNUQRzsyyXJZ1HcrWZQ4i954HA==}
 
   '@tanstack/ai-event-client@1.1.0':
     resolution: {integrity: sha512-g4ctAzbvC1CuAjjTnp8iH5hlnFzVPJybVhuRMItUb5ISC4bQsrhUyhrsZ4QHW1brEpaAhfdss+MpdWux+7glUw==}
+
+  '@tanstack/ai-event-client@1.2.0':
+    resolution: {integrity: sha512-TvGe2ph27AiDjqCbERQu7ots/Q1E747JO5oPigw/t3wG0H9BRGmobPQGVI7ti4hjx3dcHTzOKgBweeyzTxQqRg==}
 
   '@tanstack/ai-react@1.1.1':
     resolution: {integrity: sha512-BAOSK+2w/g/r2l8NXbl0GgOR3hd+uqKalWwaFLPFEVSNzTwYIoHm27uX+1D+3Fo/DArwN6P2zLkhlDPK3+jaEg==}
@@ -94,6 +100,15 @@ packages:
 
   '@tanstack/ai-utils@1.1.0':
     resolution: {integrity: sha512-li47v/794azVLourgteS/+jjH/ZF+cIp/3RMVA1VybtKAFiMy3ZGxREU10OzfUghMzYLdfpK2l6ahvlWxNVHug==}
+
+  '@tanstack/ai@1.10.1':
+    resolution: {integrity: sha512-lvurTL7jfxAgEvUyv7vtEMdfaPcQgCf3DTpE5hzviP+LZ37StR3fYyUE/+HBUqV1QzQAzBWA59ofEjtlpmK+Rg==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.9.0'
+    peerDependenciesMeta:
+      '@opentelemetry/api':
+        optional: true
 
   '@tanstack/ai@1.8.0':
     resolution: {integrity: sha512-y6Ya7qweT4U8gsi/t16cQkHXB2SLxmVJBvvjEPdkSvgDqGeea6LWRk3vpjzs12IsNAHK231DY9t4hTC0x3ZiAw==}
@@ -120,8 +135,8 @@ packages:
       react:
         optional: true
 
-  '@tanstack/store@0.11.2':
-    resolution: {integrity: sha512-sJ4mjol8uQsHV0gOJzzjwXfh2Fwm+Sz0+8deqiTm4jGbMdjzNSW+xZCFm0kUa870uhd8yi+DpKnZb5Kc4apa0Q==}
+  '@tanstack/store@0.11.3':
+    resolution: {integrity: sha512-/Mt3h2Qe67HmRMc5SJ+8jM2Fp7O4fBbwOlS0ujUvx34KgAvkvdLSHrJatv0PJG5fbvlDsACTawMMY4ptCpVI8w==}
 
   '@types/react-dom@19.3.0':
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
@@ -257,6 +272,9 @@ packages:
   fast-json-patch@3.1.1:
     resolution: {integrity: sha512-vf6IHUX2SBcA+5/+4883dsIjpBTqmfBjmYiWK1savxQmFk4JfBMLa7ynTYOs1Rolp/T1betJxHiGD3g1Mn8lUQ==}
 
+  fast-json-patch@3.1.2:
+    resolution: {integrity: sha512-Dhr5mVii8hIvjkp0Xdrun9B3GlXe3j+L4Ymv8J0h3Di996xoBi8qSDQ/sqSNKZd1NEqx55ZfcseG1MphW7MkHg==}
+
   partial-json@0.1.7:
     resolution: {integrity: sha512-Njv/59hHaokb/hRUjce3Hdv12wd60MtM9Z5Olmn+nehe0QDAsRtRbJPvJ0Z91TusF0SuZRIvnM+S4l6EIP8leA==}
 
@@ -288,6 +306,8 @@ snapshots:
 
   '@cfworker/json-schema@4.1.6': {}
 
+  '@cfworker/json-schema@4.1.7': {}
+
   '@json-render/core@0.23.2(zod@4.6.7)':
     dependencies:
       zod: 4.6.7
@@ -301,12 +321,12 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@tanstack/ai-client@1.2.1(zod@4.6.7)':
+  '@tanstack/ai-client@1.4.0(zod@4.6.7)':
     dependencies:
-      '@tanstack/ai': 1.8.0(zod@4.6.7)
-      '@tanstack/ai-event-client': 1.1.0
+      '@tanstack/ai': 1.10.1(zod@4.6.7)
+      '@tanstack/ai-event-client': 1.2.0
       '@tanstack/ai-utils': 1.1.0
-      '@tanstack/store': 0.11.2
+      '@tanstack/store': 0.11.3
     transitivePeerDependencies:
       - '@opentelemetry/api'
       - zod
@@ -315,10 +335,14 @@ snapshots:
     dependencies:
       '@tanstack/devtools-event-client': 0.4.4
 
+  '@tanstack/ai-event-client@1.2.0':
+    dependencies:
+      '@tanstack/devtools-event-client': 0.4.4
+
   '@tanstack/ai-react@1.1.1(@tanstack/ai@1.8.0(zod@4.6.7))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
       '@tanstack/ai': 1.8.0(zod@4.6.7)
-      '@tanstack/ai-client': 1.2.1(zod@4.6.7)
+      '@tanstack/ai-client': 1.4.0(zod@4.6.7)
       '@tanstack/markdown': 1.2.1(react@19.3.1)
       '@types/react': 19.3.3
       react: 19.3.1
@@ -330,6 +354,18 @@ snapshots:
       - zod
 
   '@tanstack/ai-utils@1.1.0': {}
+
+  '@tanstack/ai@1.10.1(zod@4.6.7)':
+    dependencies:
+      '@ag-ui/core': 1.0.0(zod@4.6.7)
+      '@cfworker/json-schema': 4.1.7
+      '@standard-schema/spec': 1.1.0
+      '@tanstack/ai-event-client': 1.2.0
+      '@tanstack/ai-utils': 1.1.0
+      fast-json-patch: 3.1.2
+      partial-json: 0.1.7
+    transitivePeerDependencies:
+      - zod
 
   '@tanstack/ai@1.8.0(zod@4.6.7)':
     dependencies:
@@ -349,7 +385,7 @@ snapshots:
     optionalDependencies:
       react: 19.3.1
 
-  '@tanstack/store@0.11.2': {}
+  '@tanstack/store@0.11.3': {}
 
   '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
@@ -422,6 +458,8 @@ snapshots:
   csstype@3.2.4: {}
 
   fast-json-patch@3.1.1: {}
+
+  fast-json-patch@3.1.2: {}
 
   partial-json@0.1.7: {}
 
