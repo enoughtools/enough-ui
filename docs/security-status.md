@@ -36,3 +36,19 @@ The TanStack Table 9 update keeps the existing v8 table adapter API through a co
 Node type definitions are updated to 26.6.6 with the full Node 22/24 CI matrix retained. No newer runtime APIs are introduced by this update. Both public renderer packages keep their existing runtime engine requirements.
 
 TypeScript 6 landed in PR #29, superseding Dependabot PR #26. The remaining batch includes the changes from Dependabot PRs #27 and #28, which can be closed as superseded after it merges. No vulnerability findings are suppressed.
+
+## December 14 dependency remediation
+
+The full development audit identified GHSA-3924-r96c-gp9w (minimatch),
+GHSA-37g9-w4hg-h9qr (ws), and the css-what selector advisories
+GHSA-9j36-46c5-8qff and related findings. The lockfile refresh selects patched
+minimatch 11.0.13 and ws 8.23.2 where the parent ranges allow them.
+
+Miniflare still pins ws 8.21.0, so `miniflare>ws` is temporarily overridden to
+`^8.23.2`. SVGO and css-select still constrain css-what to version 7, so the
+parser is temporarily overridden to `^8.1.0`. Version 8 is ESM-only; the
+repository's supported Node 22/24 runtimes can load synchronous ESM from
+CommonJS. The SVG dependency compatibility test exercises Astro's actual
+SVGO path and escaped class selectors. Keep the renderer, Astro and Storybook
+checks enabled, and remove these overrides when the parents adopt patched
+versions themselves.
