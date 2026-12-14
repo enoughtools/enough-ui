@@ -23,6 +23,13 @@ function content(children: React.ReactNode, chartConfig: ChartConfig = config) {
 }
 
 function mockChartSize() {
+  // Recharts measures the untransformed content box through client dimensions.
+  vi.spyOn(HTMLElement.prototype, "clientWidth", "get").mockImplementation(function () {
+    return this.classList.contains("recharts-responsive-container") ? 600 : 0
+  })
+  vi.spyOn(HTMLElement.prototype, "clientHeight", "get").mockImplementation(function () {
+    return this.classList.contains("recharts-responsive-container") ? 300 : 0
+  })
   vi.spyOn(HTMLElement.prototype, "getBoundingClientRect").mockImplementation(function () {
     const sized = this.classList.contains("recharts-responsive-container")
     const width = sized ? 600 : 0
