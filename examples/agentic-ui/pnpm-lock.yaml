@@ -24,8 +24,8 @@ importers:
         specifier: 1.6.0
         version: 1.6.0(zod@4.6.7)
       '@tanstack/ai-react':
-        specifier: 1.4.0
-        version: 1.4.0(@tanstack/ai@1.16.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        specifier: 1.5.0
+        version: 1.5.0(@tanstack/ai@1.16.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -78,11 +78,11 @@ packages:
   '@tanstack/ai-event-client@1.2.0':
     resolution: {integrity: sha512-TvGe2ph27AiDjqCbERQu7ots/Q1E747JO5oPigw/t3wG0H9BRGmobPQGVI7ti4hjx3dcHTzOKgBweeyzTxQqRg==}
 
-  '@tanstack/ai-react@1.4.0':
-    resolution: {integrity: sha512-vjyiehRby5Nqb2I+Tug0p/dzp/9TOUjcOSA1jrImyoc8y4D+u8fIS/aJBHsvO1PL9X5bMCsTcPPhlW1u0w3E1A==}
+  '@tanstack/ai-react@1.5.0':
+    resolution: {integrity: sha512-SvNynPxj8A9FVBzM6s5JKtJSD3nxbj+eAsrHdyaMmZcvM6aAtVhHNAvbuWONNF+4MUGJq+JHjk49wiNz5udulA==}
     peerDependencies:
       '@mcp-ui/client': ^7
-      '@tanstack/ai': ^1.12.0
+      '@tanstack/ai': ^1.15.0
       '@types/react': '>=18.0.0'
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -109,8 +109,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@tanstack/markdown@1.2.1':
-    resolution: {integrity: sha512-D/W8VHZe39mTGh74E5ZdmUPz9f/Gqso7ogKab3TRt3Mcto/IUGP94FTeI53hcNz1djwmo/s4hwU1og0rCPinOQ==}
+  '@tanstack/markdown@1.2.4':
+    resolution: {integrity: sha512-Mx/wgSU0ozOcPeC0j3qcFRDAwbAau9FqaGv2SJPGh0JtQeDpcekzQj+bLpP8lm5cQDtOzL6g4T1ndsdN+zdwZQ==}
     peerDependencies:
       octane: '>=0.1.12'
       react: '>=18'
@@ -321,11 +321,11 @@ snapshots:
     dependencies:
       '@tanstack/devtools-event-client': 0.4.4
 
-  '@tanstack/ai-react@1.4.0(@tanstack/ai@1.16.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@tanstack/ai-react@1.5.0(@tanstack/ai@1.16.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
       '@tanstack/ai': 1.16.0(zod@4.6.7)
       '@tanstack/ai-client': 1.6.0(zod@4.6.7)
-      '@tanstack/markdown': 1.2.1(react@19.3.1)
+      '@tanstack/markdown': 1.2.4(react@19.3.1)
       '@types/react': 19.3.4
       react: 19.3.1
     optionalDependencies:
@@ -351,7 +351,7 @@ snapshots:
 
   '@tanstack/devtools-event-client@0.4.4': {}
 
-  '@tanstack/markdown@1.2.1(react@19.3.1)':
+  '@tanstack/markdown@1.2.4(react@19.3.1)':
     optionalDependencies:
       react: 19.3.1
 
