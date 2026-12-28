@@ -18,14 +18,14 @@ importers:
         specifier: 0.24.0
         version: 0.24.0(react@19.3.1)(zod@4.6.7)
       '@tanstack/ai':
-        specifier: 1.15.0
-        version: 1.15.0(zod@4.6.7)
+        specifier: 1.16.0
+        version: 1.16.0(zod@4.6.7)
       '@tanstack/ai-client':
         specifier: 1.6.0
         version: 1.6.0(zod@4.6.7)
       '@tanstack/ai-react':
         specifier: 1.4.0
-        version: 1.4.0(@tanstack/ai@1.15.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        version: 1.4.0(@tanstack/ai@1.16.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -56,8 +56,8 @@ packages:
       zod:
         optional: true
 
-  '@cfworker/json-schema@4.1.9':
-    resolution: {integrity: sha512-H7IlKgkw7PsiKYpvVEPPZgQAv7kEKuobC4LWVdOW3REgcedGVx214jIwIOWlLSIrKl7497rUlr8upIZG5YqPRQ==}
+  '@cfworker/json-schema@4.2.0':
+    resolution: {integrity: sha512-k6JlpjyFdPKZt9C1FjL2DXIh8ntcPIaPOjlhjv/XvqF5usnJAFaHw3yXB8WOTO9OIjaw40S6Uzfhx7E0ILHzsw==}
 
   '@json-render/core@0.24.0':
     resolution: {integrity: sha512-RoKG8fNTXJ2ovwT1tvb3f6xyjDrzqZo9LTelZZoYnssuMA50oxTlWyBgjWJNy4TP+C/iFNNaI/Qcv/JPS7Te1w==}
@@ -95,8 +95,8 @@ packages:
   '@tanstack/ai-utils@1.2.0':
     resolution: {integrity: sha512-qIq7PMGwo9G6KBxh0XwJeT/LI88exq0ixbq+seMrEW6Mpz3rAOaxcqf6lT5gBndaWG9Ede8QdCzVcmL2dldQDg==}
 
-  '@tanstack/ai@1.15.0':
-    resolution: {integrity: sha512-Rf0vtWvErq8GbB4pCgiOjSilw0HnkviFetRfObRWA+pgVxZB0ct6fbqX0+xSeZ7iR9z8kN2oqhDKYxQnj9GW0w==}
+  '@tanstack/ai@1.16.0':
+    resolution: {integrity: sha512-CYZd/vg7C2KxGbdsc6L6sDoTaSdz6F3g6OeJ1COml+TZ6ysPks65YMHiw4sBSUBDyLOMRXQvz5spZcWPKziftg==}
     engines: {node: '>=18'}
     peerDependencies:
       '@opentelemetry/api': '>=1.9.0'
@@ -292,7 +292,7 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
-  '@cfworker/json-schema@4.1.9': {}
+  '@cfworker/json-schema@4.2.0': {}
 
   '@json-render/core@0.24.0(zod@4.6.7)':
     dependencies:
@@ -309,7 +309,7 @@ snapshots:
 
   '@tanstack/ai-client@1.6.0(zod@4.6.7)':
     dependencies:
-      '@tanstack/ai': 1.15.0(zod@4.6.7)
+      '@tanstack/ai': 1.16.0(zod@4.6.7)
       '@tanstack/ai-event-client': 1.2.0
       '@tanstack/ai-utils': 1.2.0
       '@tanstack/store': 0.11.3
@@ -321,9 +321,9 @@ snapshots:
     dependencies:
       '@tanstack/devtools-event-client': 0.4.4
 
-  '@tanstack/ai-react@1.4.0(@tanstack/ai@1.15.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@tanstack/ai-react@1.4.0(@tanstack/ai@1.16.0(zod@4.6.7))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
-      '@tanstack/ai': 1.15.0(zod@4.6.7)
+      '@tanstack/ai': 1.16.0(zod@4.6.7)
       '@tanstack/ai-client': 1.6.0(zod@4.6.7)
       '@tanstack/markdown': 1.2.1(react@19.3.1)
       '@types/react': 19.3.4
@@ -337,10 +337,10 @@ snapshots:
 
   '@tanstack/ai-utils@1.2.0': {}
 
-  '@tanstack/ai@1.15.0(zod@4.6.7)':
+  '@tanstack/ai@1.16.0(zod@4.6.7)':
     dependencies:
       '@ag-ui/core': 1.0.0(zod@4.6.7)
-      '@cfworker/json-schema': 4.1.9
+      '@cfworker/json-schema': 4.2.0
       '@standard-schema/spec': 1.1.0
       '@tanstack/ai-event-client': 1.2.0
       '@tanstack/ai-utils': 1.2.0
