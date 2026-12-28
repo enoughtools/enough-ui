@@ -52,3 +52,18 @@ CommonJS. The SVG dependency compatibility test exercises Astro's actual
 SVGO path and escaped class selectors. Keep the renderer, Astro and Storybook
 checks enabled, and remove these overrides when the parents adopt patched
 versions themselves.
+
+## December 28 dependency remediation
+
+The audit reported seven advisories across thirteen dependency findings: six
+domutils denial-of-service advisories and Hono's AWS Lambda Host-header
+advisory. The candidate lockfile resolves domutils 4.1.2 and Hono 4.13.28.
+Hono updates within Storybook Astro's existing dependency range.
+
+SVGO's css-select dependency still constrains domutils to version 3, which has
+no patched release. A scoped `css-select>domutils` override selects `^4.1.0`;
+htmlparser2 already allows the patched version without an override. The SVG
+dependency tests exercise Astro's actual CommonJS SVGO path with escaped,
+parent, sibling and positional selectors. Remove the override when css-select
+adopts a patched domutils range. Recheck both the local audit and GitHub alerts
+after merging; findings on main remain open until the patched lockfile lands.
