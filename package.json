@@ -626,9 +626,9 @@
     "tailwindcss": "^4.3.4",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "~6.0.3",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2",
-    "wrangler": "4.176.2"
+    "wrangler": "4.177.0"
   },
   "private": true,
   "repository": {
