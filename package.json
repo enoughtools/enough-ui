@@ -578,6 +578,7 @@
     "@radix-ui/react-tooltip": "1.5.1",
     "@shadcn/react": "0.3.1",
     "@tanstack/react-table": "9.3.1",
+    "@tanstack/react-table-v8": "npm:@tanstack/react-table@8.21.3",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "cmdk": "1.1.1",
@@ -586,14 +587,13 @@
     "input-otp": "1.5.0",
     "lucide-react": "1.85.0",
     "react-day-picker": "10.0.2",
-    "react-hook-form": "7.93.0",
+    "react-hook-form": "7.94.0",
     "react-resizable-panels": "4.27.0",
     "recharts": "3.11.3",
     "shiki": "4.6.0",
     "sonner": "2.0.8",
     "tailwind-merge": "3.7.2",
-    "vaul": "1.1.2",
-    "@tanstack/react-table-v8": "npm:@tanstack/react-table@8.21.3"
+    "vaul": "1.1.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
