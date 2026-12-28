@@ -38,6 +38,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build both renderer packages
         run: pnpm build
+      - name: Verify generated renderer manifests are committed
+        run: git diff --exit-code -- packages/react/package.json packages/astro/package.json
       - name: Install optional agentic UI example dependencies
         run: pnpm --dir examples/agentic-ui install --frozen-lockfile
       - name: Check optional agentic UI example types
